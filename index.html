@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kajal's Handmade Creations</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&family=Playfair+Display:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- External CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav id="navbar">
+        <div class="logo">
+            <a href="#">Kajal's Handmade</a>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#products">Products</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="cart-icon">
+            <i class="fas fa-shopping-bag"></i>
+            <span id="cart-counter">0</span>
+        </div>
+        <div class="hamburger">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero">
+        <div class="hero-content">
+            <h1>Beautiful Handmade Items<br>Made with Love</h1>
+            <p>Discover unique, crafted, and aesthetic pieces for your home.</p>
+            <a href="#products" class="btn-primary" id="shop-now-btn">Shop Now</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section-padding fade-in">
+        <div class="container about-container">
+            <div class="about-text">
+                <h2>Our Story</h2>
+                <div class="divider"></div>
+                <p>Welcome to Kajal's Handmade Creations! We believe in the beauty of imperfections and the warmth of things made by human hands. Our collection features thoughtfully designed, aesthetic, and sustainable handmade items ranging from hand-poured candles to delicate ceramics. Each piece is crafted with immense love and care, aimed at bringing a touch of softness and pastel joy to your everyday life.</p>
+            </div>
+            <div class="about-image">
+                <img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Crafting Table">
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="section-padding background-pastel fade-in">
+        <div class="container">
+            <h2 class="section-title">Featured Products</h2>
+            <div class="divider center"></div>
+            <div class="products-grid">
+                
+                <!-- Product 1 (Generated image) -->
+                <div class="product-card">
+                    <div class="img-container">
+                        <img src="assets/images/product_candles_1772367002959.png" alt="Scented Soy Candles">
+                    </div>
+                    <div class="product-info">
+                        <h3>Scented Soy Candles</h3>
+                        <p class="price">$24.00</p>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card">
+                    <div class="img-container">
+                        <img src="https://images.unsplash.com/photo-1610701596007-11502861dcfa?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Ceramic Mint Mug">
+                    </div>
+                    <div class="product-info">
+                        <h3>Ceramic Mint Mug</h3>
+                        <p class="price">$18.00</p>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card">
+                    <div class="img-container">
+                        <img src="https://images.unsplash.com/photo-1606760227091-3dd870d97f1d?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Macrame Wall Hanging">
+                    </div>
+                    <div class="product-info">
+                        <h3>Macrame Wall Hanging</h3>
+                        <p class="price">$45.00</p>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card">
+                    <div class="img-container">
+                        <img src="https://images.unsplash.com/photo-1581007871115-f14d9b62fef9?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Knit Throw Blanket">
+                    </div>
+                    <div class="product-info">
+                        <h3>Pastel Knit Blanket</h3>
+                        <p class="price">$60.00</p>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Product 5 -->
+                <div class="product-card">
+                    <div class="img-container">
+                        <img src="https://images.unsplash.com/photo-1596489395277-2277d345511d?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Handmade Soap">
+                    </div>
+                    <div class="product-info">
+                        <h3>Artisan Lavender Soap</h3>
+                        <p class="price">$12.00</p>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Product 6 -->
+                <div class="product-card">
+                    <div class="img-container">
+                        <img src="https://images.unsplash.com/photo-1578500494198-246f612d3b3d?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Woven Basket">
+                    </div>
+                    <div class="product-info">
+                        <h3>Cotton Rope Basket</h3>
+                        <p class="price">$32.00</p>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="section-padding fade-in">
+        <div class="container">
+            <h2 class="section-title">Our Crafting Process</h2>
+            <div class="divider center"></div>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1493106819501-66d381c466f1?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Crafting 1">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1584285420310-721a37cffe6b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Crafting 2">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1528698827591-e19ccd7bc23d?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Crafting 3">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1520699049698-acd2fcc0f69f?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Crafting 4">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1601334645209-646903cdb678?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Crafting 5">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1620321287114-f4461cfec109?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Crafting 6">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section-padding background-pastel fade-in">
+        <div class="container contact-container">
+            <div class="contact-info">
+                <h2>Get in Touch</h2>
+                <div class="divider"></div>
+                <p>Have a question or a custom request? We'd love to hear from you. Drop us a message and we'll reply as soon as possible.</p>
+                <div class="contact-details">
+                    <p><i class="fas fa-envelope"></i> hello@kajalshandmade.com</p>
+                    <p><i class="fas fa-phone"></i> +1 (234) 567-8900</p>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Artisan Lane, Creative City</p>
+                </div>
+            </div>
+            <div class="contact-form">
+                <form id="formSubmit">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" placeholder="Your Name">
+                        <span class="error-text" id="name-error"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" placeholder="Your Email">
+                        <span class="error-text" id="email-error"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" rows="5" placeholder="Your Message"></textarea>
+                        <span class="error-text" id="message-error"></span>
+                    </div>
+                    <button type="submit" class="btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">Kajal's Handmade</div>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-pinterest"></i></a>
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+            </div>
+            <p>&copy; 2026 Kajal's Handmade Creations. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- External JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
